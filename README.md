@@ -1,6 +1,6 @@
-# CPP_Programming
+# CPP_Programming_Fundamentals
 
-C++ Programming Exercises
+A collection of C++ programming exercises demonstrating fundamental concepts, including functions, loops, conditional statements, input validation, and mathematical computations.
 
 ## 1. Math Tutor
 
